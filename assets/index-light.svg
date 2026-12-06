@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="0924h Engineering Index and Shell">
+  <style>
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.08; } }
+    .blink { animation: blink 1.15s step-end infinite; }
+  </style>
+
+  <!-- Left Column: Swiss Index -->
+  <text x="0" y="15" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="#6E7781">INDEX</text>
+  <line x1="0" y1="28" x2="566" y2="28" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="0" y="58" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#6E7781">01</text><text x="32" y="58" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#0D1117">AGENTS</text><text x="122" y="58" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#57606A">Autonomous AI agents, MCP tooling &amp; CLI workflows</text><line x1="0" y1="74" x2="566" y2="74" stroke="#E5E9F0" stroke-width="1"/><text x="0" y="103" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#6E7781">02</text><text x="32" y="103" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#0D1117">SYSTEMS</text><text x="122" y="103" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#57606A">Async APIs &amp; low-latency tools in Python, TS, Rust, C++</text><line x1="0" y1="119" x2="566" y2="119" stroke="#E5E9F0" stroke-width="1"/><text x="0" y="148" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#6E7781">03</text><text x="32" y="148" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#0D1117">GAMES</text><text x="122" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#57606A">Indie RPG prototypes &amp; technical Minecraft modding</text><line x1="0" y1="164" x2="566" y2="164" stroke="#E5E9F0" stroke-width="1"/><text x="0" y="193" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="500" fill="#6E7781">04</text><text x="32" y="193" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#0D1117">STACK</text><text x="122" y="193" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#57606A">Python · TypeScript · Rust · C++ · Java · C# · GDScript</text><line x1="0" y1="209" x2="566" y2="209" stroke="#E5E9F0" stroke-width="1"/>
+
+  <!-- Center Vertical Hairline -->
+  <line x1="592" y1="4" x2="592" y2="210" stroke="#E5E9F0" stroke-width="1"/>
+
+  <!-- Right Column: Minimal UNIX Shell -->
+  <text x="618" y="15" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="#6E7781">SHELL</text>
+  <rect x="618" y="28" width="281" height="181" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+
+  <text x="636" y="55" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5"><tspan fill="#6E7781">$</tspan><tspan fill="#0D1117" font-weight="600"> whoami</tspan></text>
+  <text x="649" y="73" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#57606A">0924h (@0924haruto12)</text>
+
+  <text x="636" y="99" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5"><tspan fill="#6E7781">$</tspan><tspan fill="#0D1117" font-weight="600"> locale</tspan></text>
+  <text x="649" y="117" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#57606A">Tokyo, Japan (UTC+9)</text>
+
+  <text x="636" y="143" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5"><tspan fill="#6E7781">$</tspan><tspan fill="#0D1117" font-weight="600"> links</tspan></text>
+  <text x="649" y="161" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#57606A">0924.com · @0924h_ai</text>
+
+  <text x="636" y="192" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5"><tspan fill="#6E7781">$</tspan><tspan class="blink" dx="4" font-weight="700" fill="#2563EB">_</tspan></text>
+</svg>
