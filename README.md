@@ -16,11 +16,11 @@
 
 <br /><br />
 
-<a href="https://0924.com">
+<a href="https://0924h.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/link-web-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/link-web-light.svg" />
-    <img alt="0924.com" src="./assets/link-web-dark.svg" width="186" />
+    <img alt="0924h.com" src="./assets/link-web-dark.svg" width="186" />
   </picture>
 </a>
 &nbsp;&nbsp;
