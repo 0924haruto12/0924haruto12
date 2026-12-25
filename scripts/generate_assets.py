@@ -258,7 +258,7 @@ def render_index(t: Theme) -> str:
   <text x="649" y="117" font-family="{FONT_MONO}" font-size="11.5" fill="{t.ink_secondary}">Tokyo, Japan (UTC+9)</text>
 
   <text x="636" y="143" font-family="{FONT_MONO}" font-size="11.5"><tspan fill="{t.ink_muted}">$</tspan><tspan fill="{t.ink_primary}" font-weight="600"> links</tspan></text>
-  <text x="649" y="161" font-family="{FONT_MONO}" font-size="11.5" fill="{t.ink_secondary}">0924.com · @0924h_ai</text>
+  <text x="649" y="161" font-family="{FONT_MONO}" font-size="11.5" fill="{t.ink_secondary}">0924h.com · @0924h_ai</text>
 
   <text x="636" y="192" font-family="{FONT_MONO}" font-size="11.5"><tspan fill="{t.ink_muted}">$</tspan><tspan class="blink" dx="4" font-weight="700" fill="{t.accent}">_</tspan></text>
 </svg>
@@ -268,7 +268,7 @@ def render_index(t: Theme) -> str:
 def render_link_pill(t: Theme, kind: str) -> str:
     w, h = 186, 34
     labels = {
-        "web": "0924.com",
+        "web": "0924h.com",
         "x": "x / @0924h_ai",
         "github": "@0924haruto12",
     }
